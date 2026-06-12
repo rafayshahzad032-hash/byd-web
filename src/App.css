@@ -1,0 +1,113 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0b0c !important;
+  color: #ffffff !important;
+  font-family: Arial, sans-serif;
+}
+
+.landing-page {
+  background-color: #0b0b0c;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Cinematic Background Viewport */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8%;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.hero-content { text-align: right; }
+.hero-brand { font-size: 32px; letter-spacing: 6px; margin-bottom: 5px; color: #fff; }
+.hero-title { font-size: 110px; font-weight: 900; margin: 0; text-transform: uppercase; color: #fff; }
+
+/* Horizontal Specification Container Alignment */
+.spec-banner {
+  background-color: #121214;
+  padding: 50px 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.spec-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.spec-item { flex: 1; text-align: center; }
+.spec-item h3 { font-size: 13px; color: #86868b; text-transform: uppercase; margin: 0 0 8px 0; }
+.spec-item p { font-size: 28px; font-weight: 700; margin: 0; color: #fff; }
+.spec-item span { font-size: 12px; color: #a0a0a5; display: block; margin-top: 4px; }
+
+/* Dynamic Layout Multi-Image Sections */
+.feature-section {
+  max-width: 1200px;
+  margin: 100px auto;
+  padding: 0 40px;
+}
+
+.feature-grid {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.feature-grid.reverse { flex-direction: row-reverse; }
+.feature-image { flex: 1; }
+.feature-image img { width: 100%; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.5); }
+.feature-info { flex: 1; }
+.feature-info h2 { font-size: 36px; margin-bottom: 20px; }
+.feature-info p { color: #a0a0a5; font-size: 16px; line-height: 1.6; }
+
+/* Fleet Grid Sections Styling */
+.gallery-section {
+  max-width: 1200px;
+  margin: 120px auto;
+  padding: 0 40px;
+  text-align: center;
+}
+
+.gallery-section h2 { font-size: 36px; margin-bottom: 5px; }
+.gallery-grid {
+  display: flex;
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.gallery-item { flex: 1; text-align: center; }
+.gallery-item img { width: 100%; border-radius: 8px; box-shadow: 0 10px 20px rgba(0,0,0,0.4); }
+.gallery-item p { color: #86868b; font-size: 14px; margin-top: 15px; }
+
+/* Structural Global Footer Layout Rules */
+.global-footer {
+  background-color: #0b0b0c;
+  padding: 60px 40px 30px 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-brand h2 { font-size: 28px; margin: 0 0 15px 0; }
+.footer-brand p { color: #86868b; font-size: 13px; max-width: 400px; }
+.footer-links h4 { font-size: 14px; text-transform: uppercase; margin: 0 0 20px 0; }
+.footer-links ul { list-style: none; padding: 0; margin: 0; }
+.footer-links li { margin-bottom: 12px; }
+.footer-links a { color: #86868b; text-decoration: none; font-size: 13px; }
+.footer-bottom { max-width: 1200px; margin: 30px auto 0 auto; display: flex; justify-content: space-between; font-size: 12px; color: #636366; }
